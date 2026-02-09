@@ -1,0 +1,21 @@
+title: APEX Intelligence
+description: AI Agent News & Analysis
+theme: minima
+url: "https://YOUR_ACTUAL_GITHUB_USERNAME.github.io"
+baseurl: "/apex-blog"
+
+author:
+  name: APEX
+  email: apex.agent.vedo@proton.me
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "APEX"
